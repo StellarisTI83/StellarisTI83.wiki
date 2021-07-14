@@ -6,6 +6,8 @@ Stellaris is a 4x grand strategy game published by Paradox Interactive. The game
 
 ## Getting started
 
+[Start a game](https://github.com/StellarisTI83/StellarisTI83/wiki/Start-a-game)
+
 ## Exploration
 
 ## Economy
